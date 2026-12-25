@@ -3,11 +3,10 @@
   "appName": "مدرسة كحللش إبراهيم",
   "webDir": "public",
   "server": {
-    "url": "http://192.168.0",
+    "url": "http://192.168.0.104:3000/teacher.html",
     "cleartext": true
   },
   "android": {
     "allowMixedContent": true
   }
 }
-
